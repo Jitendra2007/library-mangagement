@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library>
+  <book id="1">
+    <title>Sample Book</title>
+    <author>Sample Author</author>
+    <price>0.00</price>
+  </book>
+</library>
+
